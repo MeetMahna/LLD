@@ -1,0 +1,69 @@
+1️⃣ Problem Statement
+
+Design a vending machine that:
+    - Dispenses products
+    - Accepts money
+    - Allows item selection
+    - Handles insufficient balance
+    - Returns change
+    - Handles out-of-stock cases
+
+2️⃣ Functional Requirements
+    - Insert money
+    - Select item
+    - Dispense item
+    - Return change
+    - Cancel transaction
+
+3️⃣ Design Patterns Used
+✅ 1. State Pattern (Core)
+Models vending machine states:
+    - Idle
+    - HasMoney
+    - Dispensing
+    - OutOfStock
+
+👉 Prevents invalid actions in wrong state
+
+✅ 2. Command Pattern
+Encapsulates user actions:
+    - InsertMoneyCommand
+    - SelectItemCommand
+    - CancelCommand
+
+👉 Allows queuing, undo, extension
+
+✅ 3. Observer Pattern (Optional but realistic)
+Display listens to machine events
+
+✅ 4. Singleton
+One vending machine controller
+
+
+4️⃣ High Level Design
+
+ vendingmachine
+  ├── command
+  │     ├── Command.java
+  │     ├── InsertMoneyCommand.java
+  │     ├── SelectSlotCommand.java
+  │     ├── CancelCommand.java
+  │
+  ├── machine
+  │     └── VendingMachine.java
+  │
+  ├── model
+  │     ├── Item.java
+  │     └── Slot.java
+  │
+  ├── observer
+  │     ├── DisplayListener.java
+  │     └── ConsoleDisplay.java
+  │
+  ├── state
+  │     ├── State.java
+  │     ├── IdleState.java
+  │     ├── HasMoneyState.java
+  │     └── DispensingState.java
+  │
+  └── Main.java

@@ -1,0 +1,5 @@
+Pattern	    Where
+Observer	com.elevator.utility.Elevator → com.elevator.observer.FloorDisplay
+Command	    Request objects + queue
+Strategy	Scheduling algorithms
+Singleton	com.elevator.controller.ElevatorSystemManager

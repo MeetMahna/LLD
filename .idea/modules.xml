@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/01_Tick_Tack_Toe/01_Tick_Tack_Toe.iml" filepath="$PROJECT_DIR$/01_Tick_Tack_Toe/01_Tick_Tack_Toe.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_Elevator/02_Elevator.iml" filepath="$PROJECT_DIR$/02_Elevator/02_Elevator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/03_Vending_Machine/03_Vending_Machine.iml" filepath="$PROJECT_DIR$/03_Vending_Machine/03_Vending_Machine.iml" />
+      <module fileurl="file://$PROJECT_DIR$/04_Movie_Booking_System/04_Movie_Booking_System.iml" filepath="$PROJECT_DIR$/04_Movie_Booking_System/04_Movie_Booking_System.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LLD.iml" filepath="$PROJECT_DIR$/LLD.iml" />
+    </modules>
+  </component>
+</project>
